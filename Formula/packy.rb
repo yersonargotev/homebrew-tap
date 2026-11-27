@@ -1,25 +1,25 @@
 class Packy < Formula
   desc "AI coding workflow installer"
   homepage "https://github.com/yersonargotev/packy"
-  version "0.2.37"
+  version "0.2.38"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yersonargotev/packy/releases/download/v0.2.37/packy_v0.2.37_darwin_arm64.tar.gz"
-      sha256 "bba973b664b84f8ffe100846728dcc4313c757739f8f3d74bddb21efdedcff26"
+      url "https://github.com/yersonargotev/packy/releases/download/v0.2.38/packy_v0.2.38_darwin_arm64.tar.gz"
+      sha256 "2010a400d979aab3b53e629b5b1a8dc3f8a0bf48e2a4bf34ca976c8b7ef4d30d"
     else
-      url "https://github.com/yersonargotev/packy/releases/download/v0.2.37/packy_v0.2.37_darwin_amd64.tar.gz"
-      sha256 "ce00173393ff9ebbe4d86e39600315046fa49b2c366db17c8381dc9eaf9abece"
+      url "https://github.com/yersonargotev/packy/releases/download/v0.2.38/packy_v0.2.38_darwin_amd64.tar.gz"
+      sha256 "18861323a9df87960bfa4619c3e015b91d63a63bfade073f84d0bc36733a361d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yersonargotev/packy/releases/download/v0.2.37/packy_v0.2.37_linux_arm64.tar.gz"
-      sha256 "3153e10f2ff36dc9ba5455ea4a796a43deda7d908f83f9057275a3d2751fc42a"
+      url "https://github.com/yersonargotev/packy/releases/download/v0.2.38/packy_v0.2.38_linux_arm64.tar.gz"
+      sha256 "19cf93840d26960f7f679c9b660145b2bf1aed15b9aab9862bba98064e592b45"
     else
-      url "https://github.com/yersonargotev/packy/releases/download/v0.2.37/packy_v0.2.37_linux_amd64.tar.gz"
-      sha256 "44a34ede0f5154e94c5ec3bc0b04806b3b7f21ccfa1670df5fd48e7d45c3d67a"
+      url "https://github.com/yersonargotev/packy/releases/download/v0.2.38/packy_v0.2.38_linux_amd64.tar.gz"
+      sha256 "6b38d833b017c30bf0a3f283fc03ff238d4f3b60c3acd7bb5cd6bc59dd6319a5"
     end
   end
 
